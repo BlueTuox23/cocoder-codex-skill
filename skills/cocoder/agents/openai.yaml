@@ -1,0 +1,4 @@
+interface:
+  display_name: "CoCoder for Codex"
+  short_description: "Plan file ownership, dependencies and independent review"
+  default_prompt: "Use $cocoder to propose a dependency-aware plan, explain whether parallel work would help, and identify integration checks."

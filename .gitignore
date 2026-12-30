@@ -1,0 +1,24 @@
+# Keep generated environments, local settings and experiment data out of Git.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+build/
+dist/
+.env
+.env.*
+*.log
+*.sqlite*
+*.jsonl
+*.whl
+*.pem
+*.key
+.codex/
+.agents/
+.idea/
+.vscode/
+.DS_Store

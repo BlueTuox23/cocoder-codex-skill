@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Cite this software for the Codex adaptation. Please also cite the original Co-Coder paper listed in references when using its method."
+title: "CoCoder for Codex"
+type: software
+authors:
+  - name: "BlueTuox23"
+    website: "https://github.com/BlueTuox23"
+repository-code: "https://github.com/BlueTuox23/cocoder-codex-skill"
+license: Apache-2.0
+references:
+  - type: conference-paper
+    title: "When Parallelism Pays Off: Cohesion-Aware Task Partitioning for Multi-Agent Coding"
+    authors:
+      - family-names: Yang
+        given-names: Xu
+      - family-names: Nie
+        given-names: Lunyiu
+      - family-names: Chandra
+        given-names: Ethan
+      - family-names: Gannutin
+        given-names: Stanislav
+      - family-names: Lin
+        given-names: Fangru
+      - family-names: Chaudhuri
+        given-names: Swarat
+    year: 2026
+    collection-title: "Advances in Neural Information Processing Systems"
+    url: "https://openreview.net/forum?id=wYda526jWp"
+    repository-code: "https://github.com/Flitternie/CoCoder"

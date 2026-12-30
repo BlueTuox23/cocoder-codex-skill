@@ -1,0 +1,27 @@
+CoCoder for Codex
+Independent adaptation maintained by BlueTuox23.
+
+This distribution includes modified source from Co-Coder.
+Copyright 2026 Co-Coder Authors
+Apache License, Version 2.0 (see LICENSE)
+https://github.com/Flitternie/CoCoder
+Revision 64fddee20db2b7ec992fa7e0f5b088fb9147a0fa
+
+The skill's scripts/partition.py adapts the default pipeline in
+code_team/cohesionbase/partition/ and
+code_team/cohesionbase/tools/partition_into_groups.py.
+The adaptation consolidates the routines, removes unrelated variants and SDK
+dependencies, supports declared non-Python nodes and uses the Infomap Result API.
+Local source indexing, focused scheduling, Codex guidance and tests are part
+of this independent distribution. No author or platform endorsement is implied.
+
+We thank Xu Yang, Lunyiu Nie, Ethan Chandra, Stanislav Gannutin, Fangru Lin
+and Swarat Chaudhuri for the paper and the public implementation.
+When Parallelism Pays Off: Cohesion-Aware Task Partitioning for Multi-Agent Coding
+Advances in Neural Information Processing Systems, 2026.
+https://openreview.net/forum?id=wYda526jWp
+https://arxiv.org/abs/2606.00953
+
+Infomap 2.16.1 is installed separately under GPL-3.0-or-later.
+https://github.com/mapequation/infomap
+No Infomap distribution is bundled in this source tree.

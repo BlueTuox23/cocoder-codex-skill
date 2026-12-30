@@ -1,0 +1,5 @@
+{
+  "src/reader.py": [],
+  "src/metrics.py": [],
+  "src/summary.py": ["src/reader.py", "src/metrics.py"]
+}
